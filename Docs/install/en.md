@@ -187,3 +187,13 @@ fastboot reboot
 ## Passwords
 
 * **root:** `1`
+
+## Post-install
+
+Connect to a Wi-Fi network and update your system:
+
+```sh
+apk update && apk upgrade
+```
+
+You're all set!
