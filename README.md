@@ -1,5 +1,3 @@
-<br>
-
 <a href="https://keepandroidopen.org">
   <img src="assets/keep-android-open.svg" alt="Android will become a locked-down platform in January 2027. keepandroidopen.org" width="100%">
 </a>
@@ -21,6 +19,8 @@
 * **Alpican version:** v5.0 (based on Alpine v3.25.0, aarch64);
 * [🇬🇧 Changelog EN](Docs/changelog/en.md)
 * [🇷🇺 Changelog RU](Docs/changelog/ru.md)
+---
+* [🇬🇧 Mainline EN](Docs/mainline.md)
 
 ## Images
 <p align="left">
