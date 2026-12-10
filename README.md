@@ -1,20 +1,3 @@
-# alpican is deprecated
-
-the [dev-5.0](https://github.com/99-blossom/alpican/tree/dev-5.0) branch is still here (even though its unfinished and has no changelogs for 5.0)
-
-why? im tired of working on it and my angelican is literally dying - it wont charge the battery its dead the screen is broken the usb is bad and so on. i also saw woa (no idea if its real or fake but whatveer) and darwin kernel boot logs and i feel like my work is useless and only interferes
-
-alpican takes a lot of my time (even if it doesnt look like it) and i already have plenty of other things to do. i know alpican might be one of the most usable non-android systems for blossom (though ut 24.04 is obviously better - it has gpu acceleration and calls work but on vendor q). releases keep getting delayed and i feel guilty
-
-this is how i feel and i wont hide that i felt like this through the whole project. thanks to everyone who downloaded it used it or did anything with it and to those (if any) who were waiting for alpican 5.0 - im sorry
-
-its the same story as angentoo but without continuation
-
-please dont let alpican die
-
-<details>
-<summary>old readme</summary>
-
 <br>
 
 <a href="https://keepandroidopen.org">
@@ -29,8 +12,8 @@ please dont let alpican die
 <h2 align="center">Alpican – R / OSS Vendor</h2>
 <p align="center">Alpine Linux for <code>xiaomi-blossom</code></p>
 
-> [!WARNING]  
-> **You** are solely responsible for **any** damage, data loss, bricking, or loss of warranty to your device. 
+> [!WARNING]
+> **You** are solely responsible for **any** damage, data loss, bricking, or loss of warranty to your device.
 >
 > Proceed **only** if you fully understand what you are doing and accept all associated risks. If not, please leave this page!
 
@@ -56,9 +39,11 @@ please dont let alpican die
 
 
 ## Why
-This project **aims** to bring a minimal, fast, and highly customizable `Alpine Linux` environment to `xiaomi-blossom` (**MT6762** / **MT6765**) devices. The **goal** is to move beyond heavily modified Android userlands and explore a clean, _Unix-like_ system on mobile hardware.
+This project **aims** to bring a minimal, fast, and highly customizable `Alpine Linux` environment to `xiaomi-blossom` (**MT6762** / **MT6765**) devices. The **goal** is to move beyond heavily modified Android userlands and explore a clean,
+ _Unix-like_ system on mobile hardware.
 
-Alpine was chosen because of its simplicity, small footprint, and flexibility. It provides a lightweight base system that can be easily adapted for embedded devices and experimental ports. Unlike traditional Android-based distributions, Alpine gives **full** control over the system without unnecessary services or background overhead.
+Alpine was chosen because of its simplicity, small footprint, and flexibility. It provides a lightweight base system that can be easily adapted for embedded devices and experimental ports. Unlike traditional Android-based distributions, Alp
+ine gives **full** control over the system without unnecessary services or background overhead.
 
 If you find any bugs, please [open an issue](https://github.com/99-blossom/alpican/issues) or reach out in any way you can. I _may_ be slow to respond, as I work on projects in my free time.
 
