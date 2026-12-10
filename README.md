@@ -16,7 +16,7 @@
 > Proceed **only** if you fully understand what you are doing and accept all associated risks. If not, please leave this page!
 
 ## Changelog
-* **Alpican version:** v5.0 (based on Alpine v3.24.3, aarch64);
+* **Alpican version:** v5.0 (based on Alpine v3.25.0, aarch64);
 * [🇬🇧 Changelog EN](Docs/changelog/en.md)
 * [🇷🇺 Changelog RU](Docs/changelog/ru.md)
 
