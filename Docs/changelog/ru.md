@@ -1,4 +1,30 @@
-## 4.1 (Последняя версия)
+## 5.0 (Последняя версия)
+* **Документация**:
+  - **GPU** перемещён из **Broken** в **Experimental**
+* **Установка**:
+  - В **`TARGETS=`** добавлены `dandelion`, `angelica`, `angelicain`, `cattail`,
+  - Добавлен скрипт `install.bat` для Windows,
+  - Теперь необходимо положить **стоковый** `boot.img` как `boot-stock.img`
+* **Ядро**:
+  - Исправлен **UAF** в `l2cap_sock_cleanup_listen()` против `l2cap_conn_del()` ([8db5bd1](https://github.com/99-blossom/kernel_xiaomi_blossom_gnulinux/commit/8db5bd1aefe627cc50b95135dec2be0d029e82fd)),
+  - Исправлен **UAF** в `packet_release()` через гонку `NETDEV_UP` ([ea503a2](https://github.com/99-blossom/kernel_xiaomi_blossom_gnulinux/commit/ea503a222a3d7da656983d912796844301706e67)),
+  - Исправлена уязвимость **GhostLock** ([CVE-2026-43499](https://nvd.nist.gov/vuln/detail/cve-2026-43499)) ([e596b1b](https://github.com/99-blossom/kernel_xiaomi_blossom_linux/commit/e596b1b0c09b425a45bd403088a5e0039b2e05ef)),
+  - Исправлен высокий load average (~10),
+  - Отключены неиспользуемые `LOGO_LINUX_MONO` и `LOGO_LINUX_VGA16` в `defconfig` (при этом `LOGO_LINUX_CLUT224` всё ещё включён),
+  - Изменён cmdline (`loglevel=0` **→** `loglevel=2`),
+  - Изменён localversion (`-gnulinux-unified` **→** `-linux-unified`),
+  - Добавлена и включена поддержка зарядного устройства **SGM41513**,
+  - Добавлен (но не включён) `CONFIG_LOGO_LIBRE_CLUT224`.
+* **rootfs**:
+  - Обновление до **Alpine 3.24.3**,
+  - `curl`, `e2fsprogs` и `e2fsprogs-extra` теперь предустановлены по умолчанию,
+  - Добавлен `/etc/alpican-release`, чтобы было проще определить версию, работающую на устройстве,
+  - Добавлен скрипт `alpican-check-updates` для проверки последней и установленной версий,
+  - Удалён `/agetty.ttyGS0`
+  - Теперь `loopback` запускается при загрузке ([#5](https://github.com/99-blossom/alpican/issues/5)).
+* **initramfs**:
+  - Исправлена работа серийной консоли.
+## 4.1
 * **initramfs**:
   - Исправлена опечатка в перенаправлении потоков (`2>&0` заменено на `2>&1`) для корректного вывода ошибок в аварийной оболочке по ACM,
   - Динамический парсинг устройства из `androidboot.hwname=`, вместо захардкоженного **Redmi 9C NFC**,
