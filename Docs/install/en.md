@@ -9,7 +9,7 @@
 
 ## Partition Backup
 
-The installer overwrites the `boot`, `vbmeta`, `lk`, and `logo` partitions, and also `userdata` unless you skip flashing it (see the userdata question in [Installation](#installation)). Back up the partitions in advance from Android with root access:
+The installer overwrites the `boot`, `vbmeta`, `lk`, `logo`, and `userdata` partitions. Back up the partitions in advance from Android with root access:
 
 ```sh
 dd if=/dev/block/by-name/boot of=/sdcard/boot.img
