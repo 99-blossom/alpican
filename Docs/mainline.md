@@ -10,9 +10,9 @@ Previously, U-Boot was chain-loaded by LK. Now it boots **instead of** LK, using
 However, I have no plans to replace LK with U-Boot at the moment.
 
 ### Mainline Kernel
-Alpican can boot into Alpine userspace from an SD card on mainline kernel 7.1.0 using [uniLoader](https://github.com/ivoszbg/uniLoader), which officially supports `xiaomi-blossom` :
+Alpican can boot into Alpine userspace from an eMMC, with working Wi-Fi on a [mainline kernel 7.1.0](https://github.com/SachaTending/linux-mt6765) using [uniLoader](https://github.com/ivoszbg/uniLoader), which officially supports `xiaomi-blossom`:
 
-<img src="../assets/mainline-7.1.0.jpg" alt="Alpican running mainline kernel 7.1.0" width="400">
+<img src="../assets/mainline-7.1.0.jpg" alt="Alpican running mainline kernel 7.1.0" width="770">
 
 
 ### pmOS moment
